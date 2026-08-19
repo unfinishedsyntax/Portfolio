@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3490 >>
+stream
+BT
+/F2 13 Tf 1 0 0 1 56 800 Tm (ASHUTOSH KUMAR) Tj
+/F1 10 Tf 1 0 0 1 56 784 Tm (Data Scientist | AI/ML | Data Analytics | Financial Risk Analytics) Tj
+/F1 10 Tf 1 0 0 1 56 768 Tm (India  |  mailtooashu321@gmail.com  |  +91 75419 09870) Tj
+/F1 10 Tf 1 0 0 1 56 752 Tm (github.com/unfinishedsyntax  |  linkedin.com/in/ashutosh-kumar-2112003yyrywe4) Tj
+/F1 10 Tf 1 0 0 1 56 736 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 720 Tm (SUMMARY) Tj
+/F1 10 Tf 1 0 0 1 56 704 Tm (Data Scientist with hands-on experience in credit and financial risk analytics,) Tj
+/F1 10 Tf 1 0 0 1 56 688 Tm (predictive modeling, data quality, and BI dashboarding.) Tj
+/F1 10 Tf 1 0 0 1 56 672 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 656 Tm (EXPERIENCE) Tj
+/F1 10 Tf 1 0 0 1 56 640 Tm (Data Scientist - Bajaj Finance \(Feb 2025 - Apr 2025\)) Tj
+/F1 10 Tf 1 0 0 1 56 624 Tm (- Collected, cleaned and analyzed financial datasets of 100K+ records \(+20% efficiency\).) Tj
+/F1 10 Tf 1 0 0 1 56 608 Tm (- Built predictive models for loan forecasting, improving campaign ROI by 12%.) Tj
+/F1 10 Tf 1 0 0 1 56 592 Tm (- Deployed a RAG pipeline to automate reporting, reducing manual work by 30%.) Tj
+/F1 10 Tf 1 0 0 1 56 576 Tm (- Created KPI dashboards in Power BI and Tableau, cutting turnaround by 25%.) Tj
+/F1 10 Tf 1 0 0 1 56 560 Tm (- Integrated customer segmentation models to improve campaign targeting.) Tj
+/F1 10 Tf 1 0 0 1 56 544 Tm () Tj
+/F1 10 Tf 1 0 0 1 56 528 Tm (Analyst \(Internship\) - JIMSH, Kolkata \(Aug 2025 - Oct 2025\)) Tj
+/F1 10 Tf 1 0 0 1 56 512 Tm (- Customer segmentation on Health Card users; renewal rates improved by 20%.) Tj
+/F1 10 Tf 1 0 0 1 56 496 Tm (- Revenue analysis of health card operations with interactive Power BI dashboards.) Tj
+/F1 10 Tf 1 0 0 1 56 480 Tm (- Cleaning scripts and validation checks; retrieval time improved by 30%.) Tj
+/F1 10 Tf 1 0 0 1 56 464 Tm (- Automated reports with Excel, Python, Power BI; manual reporting time -40%.) Tj
+/F1 10 Tf 1 0 0 1 56 448 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 432 Tm (PROJECTS) Tj
+/F1 10 Tf 1 0 0 1 56 416 Tm (Credit Card Fraud Detection - 50K+ transactions, 94.4% recall, 88.6% precision,) Tj
+/F1 10 Tf 1 0 0 1 56 400 Tm (ROC-AUC 0.999, custom SMOTE without train/test leakage.) Tj
+/F1 10 Tf 1 0 0 1 56 384 Tm (Credit Risk Scoring & Portfolio Dashboard - default-probability model on a) Tj
+/F1 10 Tf 1 0 0 1 56 368 Tm (20,000-loan portfolio with an Excel KPI dashboard.) Tj
+/F1 10 Tf 1 0 0 1 56 352 Tm (Loan Chatbot - rule-based + RAG LLM assistant with PDF generation and scoring.) Tj
+/F1 10 Tf 1 0 0 1 56 336 Tm (Data Quality Audit Pipeline - profiling 8K records into a composite quality score.) Tj
+/F1 10 Tf 1 0 0 1 56 320 Tm (Financial Sector Data Analysis - Credit-Deposit Ratio, NPAs and GVA analysis.) Tj
+/F1 10 Tf 1 0 0 1 56 304 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 288 Tm (SKILLS) Tj
+/F1 10 Tf 1 0 0 1 56 272 Tm (Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Power BI, Tableau, Excel,) Tj
+/F1 10 Tf 1 0 0 1 56 256 Tm (Streamlit, Machine Learning, Deep Learning, LSTM, ARIMA, RAG, Generative AI, AWS.) Tj
+/F1 10 Tf 1 0 0 1 56 240 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 224 Tm (EDUCATION) Tj
+/F1 10 Tf 1 0 0 1 56 208 Tm (B.Tech, Computer Science & Engineering - MAKAUT, West Bengal, 2025, CGPA 7.8) Tj
+/F1 10 Tf 1 0 0 1 56 192 Tm (Coursework: DBMS, Data Structures & Algorithms, Operating Systems) Tj
+/F1 10 Tf 1 0 0 1 56 176 Tm () Tj
+/F2 13 Tf 1 0 0 1 56 160 Tm (CERTIFICATIONS) Tj
+/F1 10 Tf 1 0 0 1 56 144 Tm (Data Analyst - Udemy | Generative AI - Udemy) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003793 00000 n 
+0000003863 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3938
+%%EOF
