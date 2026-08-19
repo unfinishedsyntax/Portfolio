@@ -34,44 +34,22 @@ npm run build
 
 This outputs a static/client bundle suitable for most static hosts.
 
-## Deploying to common platforms
+## Deploying to GitHub Pages
 
-### Vercel
-1. Push the project to GitHub/GitLab/Bitbucket.
-2. Import the repo in Vercel.
-3. Framework preset: **Other** (or leave blank).
-4. Build command: `npm run build`
-5. Output directory: `dist` (check what `vite.config.ts` produces; usually `dist` or `dist/client`).
-6. Deploy.
-
-#### Fix: repository or commit reference not found
-
-The project must have at least one commit on the branch selected by Vercel. From the project directory, run:
+1. Create an empty repository on GitHub.
+2. Replace the placeholder remote with the repository URL, then push `main`:
 
 ```bash
-git status
-git branch --show-current
+git remote remove origin
 git remote add origin https://github.com/<your-account>/<your-repository>.git
 git push -u origin main
 ```
 
-If `origin` already exists, skip the `git remote add` command. In Vercel, open **Project Settings > Git**, confirm that the connected repository is the same one you pushed to, and set the production branch to `main`. Then redeploy the latest commit. If Vercel still references an old branch or commit, disconnect and reconnect the repository before redeploying.
+3. The included GitHub Actions workflow builds the site and publishes it to GitHub Pages.
+4. In the GitHub repository, open **Settings > Pages** and set **Source** to **GitHub Actions**.
+5. Open the workflow run under **Actions**. After it completes, GitHub will show the Pages URL.
 
-### Netlify
-1. Drag-and-drop the `dist/` folder after building, or connect a Git repo.
-2. Build command: `npm run build`
-3. Publish directory: `dist`
-4. Add a `_redirects` file in `public/` only if your host does not support SPA fallbacks (TanStack Start normally handles this internally).
-
-### Cloudflare Pages
-1. Connect your Git repo or upload the build folder.
-2. Build command: `npm run build`
-3. Output directory: `dist`
-
-### GitHub Pages
-1. Set `base: "/your-repo-name/"` in `vite.config.ts` if deploying to a subpath.
-2. Use a GitHub Action to run `npm run build` and push `dist/` to the `gh-pages` branch.
-3. Enable GitHub Pages from that branch.
+For a project site, the URL is usually `https://<your-account>.github.io/<your-repository>/`.
 
 ## Notes
 
