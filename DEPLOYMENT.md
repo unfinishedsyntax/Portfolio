@@ -44,6 +44,19 @@ This outputs a static/client bundle suitable for most static hosts.
 5. Output directory: `dist` (check what `vite.config.ts` produces; usually `dist` or `dist/client`).
 6. Deploy.
 
+#### Fix: repository or commit reference not found
+
+The project must have at least one commit on the branch selected by Vercel. From the project directory, run:
+
+```bash
+git status
+git branch --show-current
+git remote add origin https://github.com/<your-account>/<your-repository>.git
+git push -u origin main
+```
+
+If `origin` already exists, skip the `git remote add` command. In Vercel, open **Project Settings > Git**, confirm that the connected repository is the same one you pushed to, and set the production branch to `main`. Then redeploy the latest commit. If Vercel still references an old branch or commit, disconnect and reconnect the repository before redeploying.
+
 ### Netlify
 1. Drag-and-drop the `dist/` folder after building, or connect a Git repo.
 2. Build command: `npm run build`
